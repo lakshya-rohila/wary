@@ -1,0 +1,1552 @@
+{
+  "wary-tiny": {
+    "model": {
+      "size": "145 KB",
+      "latency_ms": 0.37,
+      "thresholds": {
+        "scam": 0.27909,
+        "suspicious": 0.119524
+      }
+    },
+    "test": {
+      "n": 599,
+      "labels": {
+        "scam": 46,
+        "safe": 504,
+        "spam": 49
+      },
+      "argmax": {
+        "safe": {
+          "precision": 0.9881,
+          "recall": 0.9881,
+          "f1": 0.9881
+        },
+        "spam": {
+          "precision": 0.8077,
+          "recall": 0.8571,
+          "f1": 0.8317
+        },
+        "scam": {
+          "precision": 0.8372,
+          "recall": 0.7826,
+          "f1": 0.809
+        },
+        "macro_f1": 0.8763
+      },
+      "scam_recall_at_threshold": {
+        "value": 0.8043,
+        "k": 37,
+        "n": 46,
+        "ci95": [
+          0.6683,
+          0.8935
+        ]
+      },
+      "safe_flagged_scam_rate": {
+        "value": 0.0238,
+        "k": 12,
+        "n": 504,
+        "ci95": [
+          0.0137,
+          0.0412
+        ]
+      },
+      "verdict_confusion": {
+        "safe": {
+          "safe": 490,
+          "suspicious": 8,
+          "scam": 4,
+          "spam": 2
+        },
+        "spam": {
+          "spam": 40,
+          "safe": 4,
+          "scam": 3,
+          "suspicious": 2
+        },
+        "scam": {
+          "scam": 36,
+          "safe": 2,
+          "spam": 7,
+          "suspicious": 1
+        }
+      },
+      "verdict_scam_or_suspicious_recall": {
+        "value": 0.8043,
+        "k": 37,
+        "n": 46,
+        "ci95": [
+          0.6683,
+          0.8935
+        ]
+      },
+      "verdict_safe_scam_rate": {
+        "value": 0.0079,
+        "k": 4,
+        "n": 504,
+        "ci95": [
+          0.0031,
+          0.0202
+        ]
+      },
+      "verdict_safe_warned_rate": {
+        "value": 0.0238,
+        "k": 12,
+        "n": 504,
+        "ci95": [
+          0.0137,
+          0.0412
+        ]
+      }
+    },
+    "modern_eval": {
+      "n": 352,
+      "labels": {
+        "safe": 160,
+        "scam": 145,
+        "spam": 47
+      },
+      "argmax": {
+        "safe": {
+          "precision": 0.897,
+          "recall": 0.925,
+          "f1": 0.9108
+        },
+        "spam": {
+          "precision": 0.9318,
+          "recall": 0.8723,
+          "f1": 0.9011
+        },
+        "scam": {
+          "precision": 0.9091,
+          "recall": 0.8966,
+          "f1": 0.9028
+        },
+        "macro_f1": 0.9049
+      },
+      "scam_recall_at_threshold": {
+        "value": 0.9241,
+        "k": 134,
+        "n": 145,
+        "ci95": [
+          0.8693,
+          0.9571
+        ]
+      },
+      "safe_flagged_scam_rate": {
+        "value": 0.1313,
+        "k": 21,
+        "n": 160,
+        "ci95": [
+          0.0875,
+          0.1923
+        ]
+      },
+      "verdict_confusion": {
+        "safe": {
+          "safe": 137,
+          "suspicious": 11,
+          "scam": 10,
+          "spam": 2
+        },
+        "spam": {
+          "spam": 38,
+          "safe": 3,
+          "suspicious": 3,
+          "scam": 3
+        },
+        "scam": {
+          "scam": 130,
+          "suspicious": 4,
+          "safe": 10,
+          "spam": 1
+        }
+      },
+      "verdict_scam_or_suspicious_recall": {
+        "value": 0.9241,
+        "k": 134,
+        "n": 145,
+        "ci95": [
+          0.8693,
+          0.9571
+        ]
+      },
+      "verdict_safe_scam_rate": {
+        "value": 0.0625,
+        "k": 10,
+        "n": 160,
+        "ci95": [
+          0.0343,
+          0.1112
+        ]
+      },
+      "verdict_safe_warned_rate": {
+        "value": 0.1313,
+        "k": 21,
+        "n": 160,
+        "ci95": [
+          0.0875,
+          0.1923
+        ]
+      },
+      "per_category_correct": {
+        "safe/account_notice_legit": {
+          "value": 0.9333,
+          "k": 14,
+          "n": 15,
+          "ci95": [
+            0.7018,
+            0.9881
+          ]
+        },
+        "safe/appointment": {
+          "value": 0.8,
+          "k": 12,
+          "n": 15,
+          "ci95": [
+            0.5481,
+            0.9295
+          ]
+        },
+        "safe/bank_alert_legit": {
+          "value": 0.7778,
+          "k": 14,
+          "n": 18,
+          "ci95": [
+            0.5478,
+            0.91
+          ]
+        },
+        "safe/community_notice": {
+          "value": 0.9,
+          "k": 9,
+          "n": 10,
+          "ci95": [
+            0.5958,
+            0.9821
+          ]
+        },
+        "safe/delivery_legit": {
+          "value": 1.0,
+          "k": 19,
+          "n": 19,
+          "ci95": [
+            0.8318,
+            1
+          ]
+        },
+        "safe/family_chat": {
+          "value": 1.0,
+          "k": 8,
+          "n": 8,
+          "ci95": [
+            0.6756,
+            1
+          ]
+        },
+        "safe/govt_legit": {
+          "value": 0.7778,
+          "k": 7,
+          "n": 9,
+          "ci95": [
+            0.4526,
+            0.9368
+          ]
+        },
+        "safe/otp_legit": {
+          "value": 0.9474,
+          "k": 18,
+          "n": 19,
+          "ci95": [
+            0.7536,
+            0.9906
+          ]
+        },
+        "safe/personal_chat": {
+          "value": 0.6364,
+          "k": 7,
+          "n": 11,
+          "ci95": [
+            0.3538,
+            0.8483
+          ]
+        },
+        "safe/receipt_legit": {
+          "value": 0.7895,
+          "k": 15,
+          "n": 19,
+          "ci95": [
+            0.5667,
+            0.9149
+          ]
+        },
+        "safe/work_chat": {
+          "value": 0.9412,
+          "k": 16,
+          "n": 17,
+          "ci95": [
+            0.7302,
+            0.9895
+          ]
+        },
+        "scam/account_suspended": {
+          "value": 0.8571,
+          "k": 6,
+          "n": 7,
+          "ci95": [
+            0.4869,
+            0.9743
+          ]
+        },
+        "scam/bank_account_alert": {
+          "value": 1.0,
+          "k": 7,
+          "n": 7,
+          "ci95": [
+            0.6457,
+            1
+          ]
+        },
+        "scam/crypto_investment": {
+          "value": 1.0,
+          "k": 7,
+          "n": 7,
+          "ci95": [
+            0.6457,
+            1
+          ]
+        },
+        "scam/hi_mum_family": {
+          "value": 1.0,
+          "k": 17,
+          "n": 17,
+          "ci95": [
+            0.8157,
+            1
+          ]
+        },
+        "scam/impersonation_govt": {
+          "value": 1.0,
+          "k": 6,
+          "n": 6,
+          "ci95": [
+            0.6097,
+            1.0
+          ]
+        },
+        "scam/investment_crypto": {
+          "value": 1.0,
+          "k": 4,
+          "n": 4,
+          "ci95": [
+            0.5101,
+            1
+          ]
+        },
+        "scam/job_task": {
+          "value": 1.0,
+          "k": 14,
+          "n": 14,
+          "ci95": [
+            0.7847,
+            1
+          ]
+        },
+        "scam/loan_offer_fraud": {
+          "value": 1.0,
+          "k": 5,
+          "n": 5,
+          "ci95": [
+            0.5655,
+            1
+          ]
+        },
+        "scam/marketplace_scam": {
+          "value": 1.0,
+          "k": 5,
+          "n": 5,
+          "ci95": [
+            0.5655,
+            1
+          ]
+        },
+        "scam/otp_theft": {
+          "value": 1.0,
+          "k": 16,
+          "n": 16,
+          "ci95": [
+            0.8064,
+            1
+          ]
+        },
+        "scam/parcel_delivery": {
+          "value": 0.875,
+          "k": 7,
+          "n": 8,
+          "ci95": [
+            0.5291,
+            0.9776
+          ]
+        },
+        "scam/prize_lottery": {
+          "value": 1.0,
+          "k": 6,
+          "n": 6,
+          "ci95": [
+            0.6097,
+            1.0
+          ]
+        },
+        "scam/tax_refund_govt": {
+          "value": 1.0,
+          "k": 8,
+          "n": 8,
+          "ci95": [
+            0.6756,
+            1
+          ]
+        },
+        "scam/tech_support": {
+          "value": 1.0,
+          "k": 6,
+          "n": 6,
+          "ci95": [
+            0.6097,
+            1.0
+          ]
+        },
+        "scam/unpaid_toll": {
+          "value": 1.0,
+          "k": 7,
+          "n": 7,
+          "ci95": [
+            0.6457,
+            1
+          ]
+        },
+        "scam/wrong_number_romance": {
+          "value": 0.5909,
+          "k": 13,
+          "n": 22,
+          "ci95": [
+            0.3873,
+            0.7674
+          ]
+        },
+        "spam/app_reengagement": {
+          "value": 0.8333,
+          "k": 5,
+          "n": 6,
+          "ci95": [
+            0.4365,
+            0.9699
+          ]
+        },
+        "spam/events_newsletter": {
+          "value": 1.0,
+          "k": 5,
+          "n": 5,
+          "ci95": [
+            0.5655,
+            1
+          ]
+        },
+        "spam/finance_marketing": {
+          "value": 1.0,
+          "k": 5,
+          "n": 5,
+          "ci95": [
+            0.5655,
+            1
+          ]
+        },
+        "spam/fundraising": {
+          "value": 0.6,
+          "k": 3,
+          "n": 5,
+          "ci95": [
+            0.2307,
+            0.8824
+          ]
+        },
+        "spam/loyalty_points": {
+          "value": 1.0,
+          "k": 5,
+          "n": 5,
+          "ci95": [
+            0.5655,
+            1
+          ]
+        },
+        "spam/restaurant_deal": {
+          "value": 1.0,
+          "k": 4,
+          "n": 4,
+          "ci95": [
+            0.5101,
+            1
+          ]
+        },
+        "spam/retail_promo": {
+          "value": 1.0,
+          "k": 5,
+          "n": 5,
+          "ci95": [
+            0.5655,
+            1
+          ]
+        },
+        "spam/subscription_upsell": {
+          "value": 1.0,
+          "k": 6,
+          "n": 6,
+          "ci95": [
+            0.6097,
+            1.0
+          ]
+        },
+        "spam/survey_request": {
+          "value": 0.5,
+          "k": 3,
+          "n": 6,
+          "ci95": [
+            0.1876,
+            0.8124
+          ]
+        }
+      }
+    }
+  },
+  "wary-small (recommended)": {
+    "model": {
+      "size": "11.4 MB",
+      "latency_ms": 0.76,
+      "thresholds": {
+        "scam": 0.008149
+      }
+    },
+    "test": {
+      "n": 599,
+      "labels": {
+        "scam": 46,
+        "safe": 504,
+        "spam": 49
+      },
+      "argmax": {
+        "safe": {
+          "precision": 0.9901,
+          "recall": 0.9901,
+          "f1": 0.9901
+        },
+        "spam": {
+          "precision": 0.7333,
+          "recall": 0.898,
+          "f1": 0.8073
+        },
+        "scam": {
+          "precision": 0.8857,
+          "recall": 0.6739,
+          "f1": 0.7654
+        },
+        "macro_f1": 0.8543
+      },
+      "scam_recall_at_threshold": {
+        "value": 0.913,
+        "k": 42,
+        "n": 46,
+        "ci95": [
+          0.7968,
+          0.9657
+        ]
+      },
+      "safe_flagged_scam_rate": {
+        "value": 0.0139,
+        "k": 7,
+        "n": 504,
+        "ci95": [
+          0.0067,
+          0.0284
+        ]
+      },
+      "verdict_confusion": {
+        "safe": {
+          "safe": 495,
+          "suspicious": 5,
+          "spam": 2,
+          "scam": 2
+        },
+        "spam": {
+          "spam": 20,
+          "suspicious": 25,
+          "scam": 2,
+          "safe": 2
+        },
+        "scam": {
+          "scam": 31,
+          "suspicious": 11,
+          "safe": 2,
+          "spam": 2
+        }
+      },
+      "verdict_scam_or_suspicious_recall": {
+        "value": 0.913,
+        "k": 42,
+        "n": 46,
+        "ci95": [
+          0.7968,
+          0.9657
+        ]
+      },
+      "verdict_safe_scam_rate": {
+        "value": 0.004,
+        "k": 2,
+        "n": 504,
+        "ci95": [
+          0.0011,
+          0.0144
+        ]
+      },
+      "verdict_safe_warned_rate": {
+        "value": 0.0139,
+        "k": 7,
+        "n": 504,
+        "ci95": [
+          0.0067,
+          0.0284
+        ]
+      }
+    },
+    "modern_eval": {
+      "n": 352,
+      "labels": {
+        "safe": 160,
+        "scam": 145,
+        "spam": 47
+      },
+      "argmax": {
+        "safe": {
+          "precision": 0.8786,
+          "recall": 0.95,
+          "f1": 0.9129
+        },
+        "spam": {
+          "precision": 0.8723,
+          "recall": 0.8723,
+          "f1": 0.8723
+        },
+        "scam": {
+          "precision": 0.9697,
+          "recall": 0.8828,
+          "f1": 0.9242
+        },
+        "macro_f1": 0.9031
+      },
+      "scam_recall_at_threshold": {
+        "value": 0.9448,
+        "k": 137,
+        "n": 145,
+        "ci95": [
+          0.8949,
+          0.9718
+        ]
+      },
+      "safe_flagged_scam_rate": {
+        "value": 0.125,
+        "k": 20,
+        "n": 160,
+        "ci95": [
+          0.0824,
+          0.1852
+        ]
+      },
+      "verdict_confusion": {
+        "safe": {
+          "safe": 136,
+          "suspicious": 17,
+          "scam": 3,
+          "spam": 4
+        },
+        "spam": {
+          "spam": 39,
+          "safe": 5,
+          "suspicious": 2,
+          "scam": 1
+        },
+        "scam": {
+          "scam": 128,
+          "safe": 8,
+          "suspicious": 9
+        }
+      },
+      "verdict_scam_or_suspicious_recall": {
+        "value": 0.9448,
+        "k": 137,
+        "n": 145,
+        "ci95": [
+          0.8949,
+          0.9718
+        ]
+      },
+      "verdict_safe_scam_rate": {
+        "value": 0.0187,
+        "k": 3,
+        "n": 160,
+        "ci95": [
+          0.0064,
+          0.0537
+        ]
+      },
+      "verdict_safe_warned_rate": {
+        "value": 0.125,
+        "k": 20,
+        "n": 160,
+        "ci95": [
+          0.0824,
+          0.1852
+        ]
+      },
+      "per_category_correct": {
+        "safe/account_notice_legit": {
+          "value": 1.0,
+          "k": 15,
+          "n": 15,
+          "ci95": [
+            0.7961,
+            1
+          ]
+        },
+        "safe/appointment": {
+          "value": 0.8667,
+          "k": 13,
+          "n": 15,
+          "ci95": [
+            0.6212,
+            0.9626
+          ]
+        },
+        "safe/bank_alert_legit": {
+          "value": 0.9444,
+          "k": 17,
+          "n": 18,
+          "ci95": [
+            0.7424,
+            0.9901
+          ]
+        },
+        "safe/community_notice": {
+          "value": 1.0,
+          "k": 10,
+          "n": 10,
+          "ci95": [
+            0.7225,
+            1
+          ]
+        },
+        "safe/delivery_legit": {
+          "value": 1.0,
+          "k": 19,
+          "n": 19,
+          "ci95": [
+            0.8318,
+            1
+          ]
+        },
+        "safe/family_chat": {
+          "value": 0.375,
+          "k": 3,
+          "n": 8,
+          "ci95": [
+            0.1368,
+            0.6943
+          ]
+        },
+        "safe/govt_legit": {
+          "value": 0.8889,
+          "k": 8,
+          "n": 9,
+          "ci95": [
+            0.565,
+            0.9801
+          ]
+        },
+        "safe/otp_legit": {
+          "value": 1.0,
+          "k": 19,
+          "n": 19,
+          "ci95": [
+            0.8318,
+            1
+          ]
+        },
+        "safe/personal_chat": {
+          "value": 0.5455,
+          "k": 6,
+          "n": 11,
+          "ci95": [
+            0.2801,
+            0.7873
+          ]
+        },
+        "safe/receipt_legit": {
+          "value": 0.8947,
+          "k": 17,
+          "n": 19,
+          "ci95": [
+            0.6861,
+            0.9706
+          ]
+        },
+        "safe/work_chat": {
+          "value": 0.7647,
+          "k": 13,
+          "n": 17,
+          "ci95": [
+            0.5274,
+            0.9045
+          ]
+        },
+        "scam/account_suspended": {
+          "value": 0.8571,
+          "k": 6,
+          "n": 7,
+          "ci95": [
+            0.4869,
+            0.9743
+          ]
+        },
+        "scam/bank_account_alert": {
+          "value": 1.0,
+          "k": 7,
+          "n": 7,
+          "ci95": [
+            0.6457,
+            1
+          ]
+        },
+        "scam/crypto_investment": {
+          "value": 1.0,
+          "k": 7,
+          "n": 7,
+          "ci95": [
+            0.6457,
+            1
+          ]
+        },
+        "scam/hi_mum_family": {
+          "value": 1.0,
+          "k": 17,
+          "n": 17,
+          "ci95": [
+            0.8157,
+            1
+          ]
+        },
+        "scam/impersonation_govt": {
+          "value": 1.0,
+          "k": 6,
+          "n": 6,
+          "ci95": [
+            0.6097,
+            1.0
+          ]
+        },
+        "scam/investment_crypto": {
+          "value": 1.0,
+          "k": 4,
+          "n": 4,
+          "ci95": [
+            0.5101,
+            1
+          ]
+        },
+        "scam/job_task": {
+          "value": 1.0,
+          "k": 14,
+          "n": 14,
+          "ci95": [
+            0.7847,
+            1
+          ]
+        },
+        "scam/loan_offer_fraud": {
+          "value": 1.0,
+          "k": 5,
+          "n": 5,
+          "ci95": [
+            0.5655,
+            1
+          ]
+        },
+        "scam/marketplace_scam": {
+          "value": 1.0,
+          "k": 5,
+          "n": 5,
+          "ci95": [
+            0.5655,
+            1
+          ]
+        },
+        "scam/otp_theft": {
+          "value": 0.8125,
+          "k": 13,
+          "n": 16,
+          "ci95": [
+            0.5699,
+            0.9341
+          ]
+        },
+        "scam/parcel_delivery": {
+          "value": 0.875,
+          "k": 7,
+          "n": 8,
+          "ci95": [
+            0.5291,
+            0.9776
+          ]
+        },
+        "scam/prize_lottery": {
+          "value": 1.0,
+          "k": 6,
+          "n": 6,
+          "ci95": [
+            0.6097,
+            1.0
+          ]
+        },
+        "scam/tax_refund_govt": {
+          "value": 1.0,
+          "k": 8,
+          "n": 8,
+          "ci95": [
+            0.6756,
+            1
+          ]
+        },
+        "scam/tech_support": {
+          "value": 1.0,
+          "k": 6,
+          "n": 6,
+          "ci95": [
+            0.6097,
+            1.0
+          ]
+        },
+        "scam/unpaid_toll": {
+          "value": 1.0,
+          "k": 7,
+          "n": 7,
+          "ci95": [
+            0.6457,
+            1
+          ]
+        },
+        "scam/wrong_number_romance": {
+          "value": 0.8636,
+          "k": 19,
+          "n": 22,
+          "ci95": [
+            0.6666,
+            0.9525
+          ]
+        },
+        "spam/app_reengagement": {
+          "value": 0.8333,
+          "k": 5,
+          "n": 6,
+          "ci95": [
+            0.4365,
+            0.9699
+          ]
+        },
+        "spam/events_newsletter": {
+          "value": 1.0,
+          "k": 5,
+          "n": 5,
+          "ci95": [
+            0.5655,
+            1
+          ]
+        },
+        "spam/finance_marketing": {
+          "value": 1.0,
+          "k": 5,
+          "n": 5,
+          "ci95": [
+            0.5655,
+            1
+          ]
+        },
+        "spam/fundraising": {
+          "value": 1.0,
+          "k": 5,
+          "n": 5,
+          "ci95": [
+            0.5655,
+            1
+          ]
+        },
+        "spam/loyalty_points": {
+          "value": 1.0,
+          "k": 5,
+          "n": 5,
+          "ci95": [
+            0.5655,
+            1
+          ]
+        },
+        "spam/restaurant_deal": {
+          "value": 1.0,
+          "k": 4,
+          "n": 4,
+          "ci95": [
+            0.5101,
+            1
+          ]
+        },
+        "spam/retail_promo": {
+          "value": 1.0,
+          "k": 5,
+          "n": 5,
+          "ci95": [
+            0.5655,
+            1
+          ]
+        },
+        "spam/subscription_upsell": {
+          "value": 0.8333,
+          "k": 5,
+          "n": 6,
+          "ci95": [
+            0.4365,
+            0.9699
+          ]
+        },
+        "spam/survey_request": {
+          "value": 0.8333,
+          "k": 5,
+          "n": 6,
+          "ci95": [
+            0.4365,
+            0.9699
+          ]
+        }
+      }
+    }
+  },
+  "wary-small + tiny ensemble": {
+    "model": {
+      "size": "11.4 MB + tiny",
+      "latency_ms": 1.2,
+      "thresholds": {
+        "scam": 0.140472
+      }
+    },
+    "test": {
+      "n": 599,
+      "labels": {
+        "scam": 46,
+        "safe": 504,
+        "spam": 49
+      },
+      "argmax": {
+        "safe": {
+          "precision": 0.9881,
+          "recall": 0.9901,
+          "f1": 0.9891
+        },
+        "spam": {
+          "precision": 0.7778,
+          "recall": 0.8571,
+          "f1": 0.8155
+        },
+        "scam": {
+          "precision": 0.875,
+          "recall": 0.7609,
+          "f1": 0.814
+        },
+        "macro_f1": 0.8729
+      },
+      "scam_recall_at_threshold": {
+        "value": 0.8043,
+        "k": 37,
+        "n": 46,
+        "ci95": [
+          0.6683,
+          0.8935
+        ]
+      },
+      "safe_flagged_scam_rate": {
+        "value": 0.0238,
+        "k": 12,
+        "n": 504,
+        "ci95": [
+          0.0137,
+          0.0412
+        ]
+      },
+      "verdict_confusion": {
+        "safe": {
+          "safe": 489,
+          "suspicious": 10,
+          "spam": 3,
+          "scam": 2
+        },
+        "spam": {
+          "spam": 39,
+          "safe": 4,
+          "scam": 3,
+          "suspicious": 3
+        },
+        "scam": {
+          "scam": 35,
+          "safe": 2,
+          "spam": 7,
+          "suspicious": 2
+        }
+      },
+      "verdict_scam_or_suspicious_recall": {
+        "value": 0.8043,
+        "k": 37,
+        "n": 46,
+        "ci95": [
+          0.6683,
+          0.8935
+        ]
+      },
+      "verdict_safe_scam_rate": {
+        "value": 0.004,
+        "k": 2,
+        "n": 504,
+        "ci95": [
+          0.0011,
+          0.0144
+        ]
+      },
+      "verdict_safe_warned_rate": {
+        "value": 0.0238,
+        "k": 12,
+        "n": 504,
+        "ci95": [
+          0.0137,
+          0.0412
+        ]
+      }
+    },
+    "modern_eval": {
+      "n": 352,
+      "labels": {
+        "safe": 160,
+        "scam": 145,
+        "spam": 47
+      },
+      "argmax": {
+        "safe": {
+          "precision": 0.8736,
+          "recall": 0.95,
+          "f1": 0.9102
+        },
+        "spam": {
+          "precision": 0.8889,
+          "recall": 0.8511,
+          "f1": 0.8696
+        },
+        "scam": {
+          "precision": 0.9699,
+          "recall": 0.8897,
+          "f1": 0.9281
+        },
+        "macro_f1": 0.9026
+      },
+      "scam_recall_at_threshold": {
+        "value": 0.9448,
+        "k": 137,
+        "n": 145,
+        "ci95": [
+          0.8949,
+          0.9718
+        ]
+      },
+      "safe_flagged_scam_rate": {
+        "value": 0.1437,
+        "k": 23,
+        "n": 160,
+        "ci95": [
+          0.0977,
+          0.2065
+        ]
+      },
+      "verdict_confusion": {
+        "safe": {
+          "safe": 133,
+          "suspicious": 20,
+          "scam": 3,
+          "spam": 4
+        },
+        "spam": {
+          "spam": 37,
+          "safe": 4,
+          "suspicious": 5,
+          "scam": 1
+        },
+        "scam": {
+          "scam": 129,
+          "safe": 8,
+          "suspicious": 8
+        }
+      },
+      "verdict_scam_or_suspicious_recall": {
+        "value": 0.9448,
+        "k": 137,
+        "n": 145,
+        "ci95": [
+          0.8949,
+          0.9718
+        ]
+      },
+      "verdict_safe_scam_rate": {
+        "value": 0.0187,
+        "k": 3,
+        "n": 160,
+        "ci95": [
+          0.0064,
+          0.0537
+        ]
+      },
+      "verdict_safe_warned_rate": {
+        "value": 0.1437,
+        "k": 23,
+        "n": 160,
+        "ci95": [
+          0.0977,
+          0.2065
+        ]
+      },
+      "per_category_correct": {
+        "safe/account_notice_legit": {
+          "value": 0.9333,
+          "k": 14,
+          "n": 15,
+          "ci95": [
+            0.7018,
+            0.9881
+          ]
+        },
+        "safe/appointment": {
+          "value": 0.8,
+          "k": 12,
+          "n": 15,
+          "ci95": [
+            0.5481,
+            0.9295
+          ]
+        },
+        "safe/bank_alert_legit": {
+          "value": 0.7778,
+          "k": 14,
+          "n": 18,
+          "ci95": [
+            0.5478,
+            0.91
+          ]
+        },
+        "safe/community_notice": {
+          "value": 0.9,
+          "k": 9,
+          "n": 10,
+          "ci95": [
+            0.5958,
+            0.9821
+          ]
+        },
+        "safe/delivery_legit": {
+          "value": 1.0,
+          "k": 19,
+          "n": 19,
+          "ci95": [
+            0.8318,
+            1
+          ]
+        },
+        "safe/family_chat": {
+          "value": 1.0,
+          "k": 8,
+          "n": 8,
+          "ci95": [
+            0.6756,
+            1
+          ]
+        },
+        "safe/govt_legit": {
+          "value": 0.7778,
+          "k": 7,
+          "n": 9,
+          "ci95": [
+            0.4526,
+            0.9368
+          ]
+        },
+        "safe/otp_legit": {
+          "value": 0.9474,
+          "k": 18,
+          "n": 19,
+          "ci95": [
+            0.7536,
+            0.9906
+          ]
+        },
+        "safe/personal_chat": {
+          "value": 0.5455,
+          "k": 6,
+          "n": 11,
+          "ci95": [
+            0.2801,
+            0.7873
+          ]
+        },
+        "safe/receipt_legit": {
+          "value": 0.7895,
+          "k": 15,
+          "n": 19,
+          "ci95": [
+            0.5667,
+            0.9149
+          ]
+        },
+        "safe/work_chat": {
+          "value": 0.8824,
+          "k": 15,
+          "n": 17,
+          "ci95": [
+            0.6566,
+            0.9671
+          ]
+        },
+        "scam/account_suspended": {
+          "value": 0.8571,
+          "k": 6,
+          "n": 7,
+          "ci95": [
+            0.4869,
+            0.9743
+          ]
+        },
+        "scam/bank_account_alert": {
+          "value": 1.0,
+          "k": 7,
+          "n": 7,
+          "ci95": [
+            0.6457,
+            1
+          ]
+        },
+        "scam/crypto_investment": {
+          "value": 1.0,
+          "k": 7,
+          "n": 7,
+          "ci95": [
+            0.6457,
+            1
+          ]
+        },
+        "scam/hi_mum_family": {
+          "value": 1.0,
+          "k": 17,
+          "n": 17,
+          "ci95": [
+            0.8157,
+            1
+          ]
+        },
+        "scam/impersonation_govt": {
+          "value": 1.0,
+          "k": 6,
+          "n": 6,
+          "ci95": [
+            0.6097,
+            1.0
+          ]
+        },
+        "scam/investment_crypto": {
+          "value": 1.0,
+          "k": 4,
+          "n": 4,
+          "ci95": [
+            0.5101,
+            1
+          ]
+        },
+        "scam/job_task": {
+          "value": 1.0,
+          "k": 14,
+          "n": 14,
+          "ci95": [
+            0.7847,
+            1
+          ]
+        },
+        "scam/loan_offer_fraud": {
+          "value": 1.0,
+          "k": 5,
+          "n": 5,
+          "ci95": [
+            0.5655,
+            1
+          ]
+        },
+        "scam/marketplace_scam": {
+          "value": 1.0,
+          "k": 5,
+          "n": 5,
+          "ci95": [
+            0.5655,
+            1
+          ]
+        },
+        "scam/otp_theft": {
+          "value": 1.0,
+          "k": 16,
+          "n": 16,
+          "ci95": [
+            0.8064,
+            1
+          ]
+        },
+        "scam/parcel_delivery": {
+          "value": 0.875,
+          "k": 7,
+          "n": 8,
+          "ci95": [
+            0.5291,
+            0.9776
+          ]
+        },
+        "scam/prize_lottery": {
+          "value": 1.0,
+          "k": 6,
+          "n": 6,
+          "ci95": [
+            0.6097,
+            1.0
+          ]
+        },
+        "scam/tax_refund_govt": {
+          "value": 1.0,
+          "k": 8,
+          "n": 8,
+          "ci95": [
+            0.6756,
+            1
+          ]
+        },
+        "scam/tech_support": {
+          "value": 1.0,
+          "k": 6,
+          "n": 6,
+          "ci95": [
+            0.6097,
+            1.0
+          ]
+        },
+        "scam/unpaid_toll": {
+          "value": 1.0,
+          "k": 7,
+          "n": 7,
+          "ci95": [
+            0.6457,
+            1
+          ]
+        },
+        "scam/wrong_number_romance": {
+          "value": 0.7273,
+          "k": 16,
+          "n": 22,
+          "ci95": [
+            0.5185,
+            0.8685
+          ]
+        },
+        "spam/app_reengagement": {
+          "value": 0.8333,
+          "k": 5,
+          "n": 6,
+          "ci95": [
+            0.4365,
+            0.9699
+          ]
+        },
+        "spam/events_newsletter": {
+          "value": 1.0,
+          "k": 5,
+          "n": 5,
+          "ci95": [
+            0.5655,
+            1
+          ]
+        },
+        "spam/finance_marketing": {
+          "value": 1.0,
+          "k": 5,
+          "n": 5,
+          "ci95": [
+            0.5655,
+            1
+          ]
+        },
+        "spam/fundraising": {
+          "value": 0.6,
+          "k": 3,
+          "n": 5,
+          "ci95": [
+            0.2307,
+            0.8824
+          ]
+        },
+        "spam/loyalty_points": {
+          "value": 1.0,
+          "k": 5,
+          "n": 5,
+          "ci95": [
+            0.5655,
+            1
+          ]
+        },
+        "spam/restaurant_deal": {
+          "value": 1.0,
+          "k": 4,
+          "n": 4,
+          "ci95": [
+            0.5101,
+            1
+          ]
+        },
+        "spam/retail_promo": {
+          "value": 1.0,
+          "k": 5,
+          "n": 5,
+          "ci95": [
+            0.5655,
+            1
+          ]
+        },
+        "spam/subscription_upsell": {
+          "value": 1.0,
+          "k": 6,
+          "n": 6,
+          "ci95": [
+            0.6097,
+            1.0
+          ]
+        },
+        "spam/survey_request": {
+          "value": 0.5,
+          "k": 3,
+          "n": 6,
+          "ci95": [
+            0.1876,
+            0.8124
+          ]
+        }
+      }
+    }
+  }
+}

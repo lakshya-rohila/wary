@@ -1,0 +1,76 @@
+name: False positive
+description: Wary labelled a legitimate message as "spam" or "scam".
+title: "[False positive]: "
+labels: ["false-positive", "data"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks! False alarms make people stop trusting a tool, so these reports really help.
+
+        **Remove personal details first.** Replace names → `[NAME]`, phone numbers → `[PHONE]`,
+        account numbers → `[ACCOUNT]`, emails → `[EMAIL]`, addresses → `[ADDRESS]`,
+        codes/PINs → `[CODE]`, tracking numbers → `[REF]`.
+
+        This issue will be **public**.
+  - type: textarea
+    id: message
+    attributes:
+      label: Message text (redacted)
+      description: Paste the legitimate message with personal details replaced by placeholders.
+      placeholder: "Your [BANK] verification code is [CODE]. We will never ask you for this code."
+      render: text
+    validations:
+      required: true
+  - type: dropdown
+    id: wary_said
+    attributes:
+      label: What did Wary say?
+      options:
+        - scam
+        - spam
+    validations:
+      required: true
+  - type: input
+    id: confidence
+    attributes:
+      label: Wary's confidence (optional)
+      placeholder: "e.g. scam 0.83"
+  - type: dropdown
+    id: correct_label
+    attributes:
+      label: What should the label be?
+      options:
+        - safe
+        - spam (it's unwanted marketing, but not a scam)
+    validations:
+      required: true
+  - type: textarea
+    id: why_legit
+    attributes:
+      label: Why do you know it's legitimate?
+      description: For example, "I checked in the official app and the transaction was real", or "it's from a friend I know".
+    validations:
+      required: true
+  - type: dropdown
+    id: channel
+    attributes:
+      label: Where did you receive it?
+      options:
+        - SMS / text message
+        - WhatsApp
+        - Email
+        - Other messaging app
+        - Other
+  - type: input
+    id: country
+    attributes:
+      label: Country (optional)
+      placeholder: "e.g. Canada"
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy check
+      options:
+        - label: I have removed all real names, phone numbers, account numbers, codes and other personal details.
+          required: true

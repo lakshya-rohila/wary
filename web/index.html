@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wary: is this text a scam?</title>
+  <meta name="description" content="Paste a text message and Wary tells you if it looks like a scam. Free, open source, and it runs entirely on your device.">
+  <!-- No external requests at all: messages never leave this page. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'none'; img-src 'self' data:; form-action 'none'; base-uri 'none'">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🦉</text></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="wrap top">
+    <div class="brand"><span class="owl" aria-hidden="true">🦉</span> Wary</div>
+    <a class="gh" href="https://github.com/lakshya-rohila/wary">GitHub</a>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <h1>Is this text a scam?</h1>
+      <p class="lede">Paste a message you got by SMS, WhatsApp or any chat app. Wary checks it right here on your device.</p>
+      <p class="private"><span aria-hidden="true">🔒</span> Nothing you paste is sent anywhere. This page works with Wi-Fi off.</p>
+    </section>
+
+    <section class="checker" aria-label="Message checker">
+      <label for="msg" class="sr-only">Message text</label>
+      <textarea id="msg" rows="5" placeholder="Paste the message here…" spellcheck="false"></textarea>
+      <div class="row">
+        <button id="check" type="button" disabled>Loading model…</button>
+        <span class="samples">Try:
+          <button type="button" class="chip" data-sample="USPS: Your package is on hold due to an unpaid fee of $1.99. Pay within 24h to avoid return: https://usps-redelivery-help.top">parcel fee</button>
+          <button type="button" class="chip" data-sample="Hi Mum, it's me, I dropped my phone and this is my new number. Can you help me pay a bill today? I'll pay you back tomorrow x">"Hi Mum"</button>
+          <button type="button" class="chip" data-sample="Your Google verification code is 482913. Don't share it with anyone.">real code</button>
+          <button type="button" class="chip" data-sample="Summer SALE! 40% off all trainers this weekend only in store and online. Reply STOP to opt out.">promo</button>
+        </span>
+      </div>
+
+      <div id="result" class="result" hidden aria-live="polite">
+        <div class="verdict"><span id="icon" aria-hidden="true"></span><span id="label"></span></div>
+        <p id="advice"></p>
+        <p id="notes" class="notes" hidden></p>
+        <div class="bars" id="bars"></div>
+        <div id="why-box" hidden>
+          <h3>Why Wary thinks so</h3>
+          <ul id="why"></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="tips">
+      <h2>The 5-second rule</h2>
+      <ol>
+        <li><strong>Stop.</strong> Scammers create panic: "today", "final notice", "account locked".</li>
+        <li><strong>Don't tap the link</strong> or call the number in the message.</li>
+        <li><strong>Never share a code</strong> sent to you. No real company or bank will ask for it.</li>
+        <li><strong>Check yourself:</strong> open the official app or call the number on your card or bill.</li>
+        <li><strong>Ask someone</strong> you trust. A real emergency can wait two minutes.</li>
+      </ol>
+      <p><a href="https://github.com/lakshya-rohila/wary/blob/main/docs/STAY_SAFE.md">Read the full stay-safe guide →</a></p>
+    </section>
+
+    <p class="note">Wary is a small helper, not a guarantee. It can be wrong in both directions. If in doubt, don't click.</p>
+  </main>
+
+  <footer class="wrap foot">
+    Open source (Apache-2.0) · <span id="meta">wary-tiny</span> ·
+    <a href="https://github.com/lakshya-rohila/wary/issues/new/choose">Report a missed scam</a>
+  </footer>
+
+  <script src="model.js"></script>
+  <script src="wary.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

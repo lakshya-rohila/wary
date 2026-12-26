@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Stay Safe guide
+    url: https://github.com/lakshya-rohila/wary/blob/main/docs/STAY_SAFE.md
+    about: Think you've been scammed, or want to learn the warning signs? Start here. It also lists where to report scams in your country.
+  - name: Report a security vulnerability
+    url: https://github.com/lakshya-rohila/wary/security/advisories/new
+    about: Please report vulnerabilities privately, not as public issues.

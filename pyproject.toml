@@ -1,0 +1,52 @@
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[project]
+name = "wary"
+version = "0.1.0"
+description = "Tiny, private, on-device scam text detector: safe / spam / scam."
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.9"
+authors = [{ name = "Wary contributors" }]
+keywords = ["scam", "phishing", "smishing", "spam", "sms", "security", "nlp", "tiny-ml"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: Apache Software License",
+  "Topic :: Security",
+  "Topic :: Text Processing :: Linguistic",
+  "Operating System :: OS Independent",
+]
+# Inference has zero dependencies on purpose: it must run anywhere.
+dependencies = []
+
+[project.optional-dependencies]
+# wary-small (transformer) inference: ONNX Runtime runs on Windows, macOS, Linux (x64 + ARM)
+small = ["onnxruntime>=1.17", "tokenizers>=0.15", "numpy>=1.24", "huggingface_hub>=0.23"]
+train = [
+  "numpy>=1.26", "scipy>=1.11", "scikit-learn>=1.4", "pandas>=2.1",
+  # wary-small training + export
+  "torch>=2.2", "transformers>=4.45", "onnx>=1.16", "onnxscript>=0.1", "onnxruntime>=1.17",
+  "tokenizers>=0.15", "huggingface_hub>=0.23", "safetensors>=0.4",
+]
+dev = ["pytest>=8", "ruff>=0.5"]
+
+[project.scripts]
+wary = "wary.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/lakshya-rohila/wary"
+Issues = "https://github.com/lakshya-rohila/wary/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/wary"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"src/wary/weights/wary-tiny.json.gz" = "wary/weights/wary-tiny.json.gz"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100

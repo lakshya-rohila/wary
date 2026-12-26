@@ -1,0 +1,13 @@
+{
+  "name": "wary-scam-detector",
+  "version": "0.1.0",
+  "description": "Tiny, private, on-device scam text detector (safe / spam / scam). Zero dependencies. Browser, Node, Deno, Bun.",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "files": ["index.js", "index.d.ts", "wary.js", "model.js"],
+  "keywords": ["scam", "phishing", "smishing", "spam", "sms", "security", "on-device"],
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/lakshya-rohila/wary",
+  "repository": { "type": "git", "url": "git+https://github.com/lakshya-rohila/wary.git", "directory": "web" },
+  "engines": { "node": ">=18" }
+}

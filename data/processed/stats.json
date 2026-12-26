@@ -1,0 +1,33 @@
+{
+  "train": {
+    "safe": 4473,
+    "spam": 466,
+    "scam": 804
+  },
+  "val": {
+    "scam": 46,
+    "safe": 504,
+    "spam": 49
+  },
+  "test": {
+    "scam": 46,
+    "safe": 504,
+    "spam": 49
+  },
+  "modern_eval": {
+    "safe": 160,
+    "scam": 145,
+    "spam": 47
+  },
+  "sources_train": {
+    "mendeley": 4588,
+    "synthetic_v2": 436,
+    "synthetic": 515,
+    "uci": 161,
+    "uci_rule": 43
+  },
+  "uci_rule_relabeled": {
+    "scam": 21,
+    "spam": 41
+  }
+}
